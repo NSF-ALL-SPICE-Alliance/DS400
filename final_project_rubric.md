@@ -15,6 +15,21 @@ Students present from a knitted `.qmd` rendered to `.html` that is submitted to 
 - [ ] Knitted `.html` file is in the DS400 repository
 - [ ] Presentation was given from the knitted `.html`
 ---
+
+# Note - 
+Please add this to the top of your .qmd so the .html is downloadable with figures and looks nice:
+
+```yaml
+---
+title: "Lab 5: Mapping"
+author: "Student Name"
+format:
+  html:
+    embed-resources: true
+---
+```
+
+
  
 ## Score summary
  
